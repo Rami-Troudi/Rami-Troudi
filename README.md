@@ -72,7 +72,7 @@ I spent the last six months at Orange Digital Center, working on Smart CapEx
 <a href="https://ramitroudi.me/#p-agora"><img src="assets/agora.webp" alt="Agora" width="100%"></a>
 <p><b><a href="https://ramitroudi.me/#p-agora">Agora</a></b><br>Finds public funding, festivals and filming locations for film producers. Every fact must quote its source.</p>
 <p><sub>Next.js, NestJS, Ollama</sub></p>
-<p><a href="https://ramitroudi.me/#p-agora">Demo</a></p>
+<p><a href="https://ramitroudi.me/#p-agora">Demo</a> · <a href="https://github.com/Rami-Troudi/cinecopilot">Code</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://ramitroudi.me/#p-supervisor"><img src="assets/supervisor.webp" alt="Supervisor" width="100%"></a>
