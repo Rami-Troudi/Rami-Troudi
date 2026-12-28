@@ -192,7 +192,7 @@ Also: [Antenna Control](https://github.com/Rami-Troudi/Projet-Deep-Q-Networks), 
 
 ## Activity
 
-<!-- last-commit -->Last commit: <a href="https://github.com/Rami-Troudi/Netvision">NetVision</a>, 24 December 2026<!-- /last-commit -->
+<!-- last-commit -->Last commit: <a href="https://github.com/Rami-Troudi/Rami-Troudi.github.io">Rami-Troudi.github.io</a>, 28 December 2026<!-- /last-commit -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="A year of contributions as a skyline" width="100%"></picture>
 
