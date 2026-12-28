@@ -80,8 +80,9 @@ def parse(user):
         (node["occurredAt"], entry["repository"])
         for entry in contributions["commitContributionsByRepository"]
         for node in entry["contributions"]["nodes"]
-        # Skip private work and this profile repository itself.
-        if not entry["repository"]["isPrivate"] and entry["repository"]["name"] != LOGIN
+        # Skip private work, this profile repository and the old site, which only redirects.
+        if not entry["repository"]["isPrivate"]
+        and entry["repository"]["name"] not in (LOGIN, f"{LOGIN}.github.io")
     ]
     last = None
     if commits:
